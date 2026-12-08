@@ -1,0 +1,13 @@
+How to run:
+
+Either with this link:
+https://alesan27.github.io/Fragments/
+
+Or to run locally:
+1. Download or clone this folder, keeping the file structure as it is:
+       index.html
+       Scripts/script.js
+       Styles/style.css
+       Images/facePot.png, gallery.jpg, museum.jpg, qrCode.png, uonLogo.png
+
+2. Open index.html in your browser by double-clicking it
